@@ -1,5 +1,8 @@
 {
-  "updated_at_utc": "2026-11-29T15:47:39Z",
-  "total_channels": 226,
-  "sources_failed": []
+  "updated_at_utc": "2026-11-29T22:32:37Z",
+  "total_channels": 177,
+  "sources_failed": [
+    "All-Playlist (sportlive18): 404 Client Error: Not Found for url: https://raw.githubusercontent.com/sportlive18/All-Playlist/main/Combined.m3u",
+    "Sportlink Update: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/sportlive18/sportlink-update/main/Combined.m3u"
+  ]
 }
