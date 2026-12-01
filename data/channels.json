@@ -1,19 +1,5 @@
 [
   {
-    "name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [ENG] - MG Indian Super League 2026-27",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796094129~acl=/*~id=46945240244162431384478177162492~hmac=473c6e65c8847170cb0462bb231a601d2102f8f300894aa1e6e2ba64c005e202",
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-    "group": "sonyliv-Football",
-    "source": "SonyLIV Auto Update"
-  },
-  {
-    "name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [HIN] - MG Indian Super League 2026-27",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796094129~acl=/*~id=46945240244162431384478177162492~hmac=473c6e65c8847170cb0462bb231a601d2102f8f300894aa1e6e2ba64c005e202",
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-    "group": "sonyliv-Football",
-    "source": "SonyLIV Auto Update"
-  },
-  {
     "name": "B4U Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/b4u_movies.png",
