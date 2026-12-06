@@ -1,12 +1,5 @@
 [
   {
-    "name": "Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG] - DP World Tour",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796596069~acl=/*~id=86521092826805990456767924195603~hmac=ef6e9ee45943497875bddc81e5798a358910690359a9be8db1b9a39ed9d4ed5a",
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
-    "group": "sonyliv-Golf",
-    "source": "SonyLIV Auto Update"
-  },
-  {
     "name": "B4U Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/b4u_movies.png",
