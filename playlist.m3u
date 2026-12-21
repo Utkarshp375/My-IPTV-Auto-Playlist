@@ -1,7 +1,5 @@
 #EXTM3U
 #PLAYLIST:My IPTV Auto Playlist
-#EXTINF:-1 tvg-name="2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="sonyliv-Cricket",2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797860641~acl=/*~id=34407613715684077917532928496383~hmac=3a2a0533162fcab783f5130f8a7f8131897dbfa2268a89daaddf41e47b3db9f9
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/b4u_movies.png" group-title="Movies",B4U Movies
 https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8
 #EXTINF:-1 tvg-name="B4U Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Music.png" group-title="Music",B4U Music
